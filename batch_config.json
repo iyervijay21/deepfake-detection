@@ -1,0 +1,9 @@
+{
+  "VIDEO_DIR":         "/path/to/videos",
+  "OUTPUT_BASE_DIR":   "/path/to/output",
+  "PREDICTOR_PATH":    "/path/to/shape_predictor_81_face_landmarks.dat",
+  "WINDOW_DURATION":   10,
+  "FPS":               30,
+  "VISUALISE":         true,
+  "VISUAL_DIR_NAME":   "output_images"
+}
